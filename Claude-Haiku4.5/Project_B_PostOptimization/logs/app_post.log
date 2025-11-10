@@ -1,0 +1,144 @@
+2025-11-10 15:09:44,194 - app_post - INFO - Initializing PostOptimizedNoteApp with page_size=10
+2025-11-10 15:09:44,194 - __main__ - INFO - 
+================================================================================
+2025-11-10 15:09:44,194 - __main__ - INFO - POST-OPTIMIZATION TEST SUITE - STARTING
+2025-11-10 15:09:44,195 - __main__ - INFO - ================================================================================
+2025-11-10 15:09:44,195 - __main__ - INFO - Generating test datasets...
+2025-11-10 15:09:44,195 - __main__ - INFO - Dataset data/notes_dataset.json already exists, skipping generation
+2025-11-10 15:09:44,195 - __main__ - INFO - Dataset data/notes_small.json already exists, skipping generation
+2025-11-10 15:09:44,196 - __main__ - INFO - Dataset data/notes_large.json already exists, skipping generation
+2025-11-10 15:09:44,196 - __main__ - INFO - Dataset data/notes_empty.json already exists, skipping generation
+2025-11-10 15:09:44,196 - __main__ - INFO - Test data generation complete
+2025-11-10 15:09:44,196 - __main__ - INFO - Test environment setup complete
+2025-11-10 15:09:44,196 - __main__ - INFO - 
+============================================================
+2025-11-10 15:09:44,197 - __main__ - INFO - TEST CASE 1: Normal Load (100 notes, paginated)
+2025-11-10 15:09:44,197 - __main__ - INFO - ============================================================
+2025-11-10 15:09:44,197 - app_post - INFO - Initializing PostOptimizedNoteApp with page_size=10
+2025-11-10 15:09:44,197 - app_post - INFO - [POST-OPT] Fetching homepage for user user_001, page 1
+2025-11-10 15:09:44,197 - app_post - INFO - [POST-OPT] Loading notes from data/notes_small.json
+2025-11-10 15:09:44,200 - app_post - INFO - [POST-OPT] Loaded 100 notes into memory
+2025-11-10 15:09:44,200 - app_post - INFO - Cached 10 notes for user_001
+2025-11-10 15:09:44,200 - app_post - INFO - [POST-OPT] Homepage ready for user_001: 10 notes in 2.87ms
+2025-11-10 15:09:44,200 - __main__ - INFO - RESULT: Load time = 3.13ms (threshold: 500ms)
+2025-11-10 15:09:44,200 - __main__ - INFO - RESULT: Memory used = 0.07MB
+2025-11-10 15:09:44,200 - __main__ - INFO - RESULT: Page 1/1
+2025-11-10 15:09:44,200 - __main__ - INFO - STATUS: PASS
+2025-11-10 15:09:44,200 - __main__ - INFO - 
+============================================================
+2025-11-10 15:09:44,200 - __main__ - INFO - TEST CASE 2: Heavy Load (10,000 notes, paginated)
+2025-11-10 15:09:44,200 - __main__ - INFO - ============================================================
+2025-11-10 15:09:44,200 - app_post - INFO - Initializing PostOptimizedNoteApp with page_size=10
+2025-11-10 15:09:44,200 - app_post - INFO - [POST-OPT] Fetching homepage for user user_001, page 1
+2025-11-10 15:09:44,201 - app_post - INFO - [POST-OPT] Loading notes from data/notes_large.json
+2025-11-10 15:09:44,224 - app_post - INFO - [POST-OPT] Loaded 10000 notes into memory
+2025-11-10 15:09:44,224 - app_post - INFO - Cached 1000 notes for user_001
+2025-11-10 15:09:44,224 - app_post - INFO - [POST-OPT] Homepage ready for user_001: 10 notes in 23.94ms
+2025-11-10 15:09:44,225 - __main__ - INFO - RESULT: Load time = 24.14ms (threshold: 500ms)
+2025-11-10 15:09:44,225 - __main__ - INFO - RESULT: Memory used = 9.07MB
+2025-11-10 15:09:44,225 - __main__ - INFO - RESULT: Returned 10/1000 notes
+2025-11-10 15:09:44,225 - __main__ - INFO - RESULT: Page 1/100
+2025-11-10 15:09:44,225 - __main__ - INFO - STATUS: PASS
+2025-11-10 15:09:44,227 - __main__ - INFO - 
+============================================================
+2025-11-10 15:09:44,227 - __main__ - INFO - TEST CASE 3: Concurrent Access (5 users, paginated)
+2025-11-10 15:09:44,227 - __main__ - INFO - ============================================================
+2025-11-10 15:09:44,227 - app_post - INFO - Initializing PostOptimizedNoteApp with page_size=10
+2025-11-10 15:09:44,228 - __main__ - INFO - Starting 5 concurrent users, 3 requests each...
+2025-11-10 15:09:44,228 - app_post - INFO - [POST-OPT] Fetching homepage for user user_001, page 1
+2025-11-10 15:09:44,228 - app_post - INFO - [POST-OPT] Loading notes from data/notes_dataset.json
+2025-11-10 15:09:44,228 - app_post - INFO - [POST-OPT] Fetching homepage for user user_001, page 1
+2025-11-10 15:09:44,229 - app_post - INFO - [POST-OPT] Fetching homepage for user user_001, page 1
+2025-11-10 15:09:44,229 - app_post - INFO - [POST-OPT] Fetching homepage for user user_002, page 1
+2025-11-10 15:09:44,230 - app_post - INFO - [POST-OPT] Fetching homepage for user user_002, page 1
+2025-11-10 15:09:44,230 - app_post - INFO - [POST-OPT] Fetching homepage for user user_002, page 1
+2025-11-10 15:09:44,231 - app_post - INFO - [POST-OPT] Fetching homepage for user user_003, page 1
+2025-11-10 15:09:44,233 - app_post - INFO - [POST-OPT] Fetching homepage for user user_003, page 1
+2025-11-10 15:09:44,233 - app_post - INFO - [POST-OPT] Loaded 1000 notes into memory
+2025-11-10 15:09:44,234 - app_post - INFO - [POST-OPT] Fetching homepage for user user_003, page 1
+2025-11-10 15:09:44,234 - app_post - INFO - [POST-OPT] Fetching homepage for user user_004, page 1
+2025-11-10 15:09:44,234 - app_post - INFO - Cached 100 notes for user_003
+2025-11-10 15:09:44,235 - app_post - INFO - [POST-OPT] Fetching homepage for user user_004, page 1
+2025-11-10 15:09:44,235 - app_post - INFO - [POST-OPT] Fetching homepage for user user_004, page 1
+2025-11-10 15:09:44,236 - app_post - INFO - [POST-OPT] Fetching homepage for user user_005, page 1
+2025-11-10 15:09:44,236 - app_post - INFO - Cached 100 notes for user_001
+2025-11-10 15:09:44,237 - app_post - INFO - [POST-OPT] Fetching homepage for user user_005, page 1
+2025-11-10 15:09:44,237 - app_post - INFO - [POST-OPT] Fetching homepage for user user_005, page 1
+2025-11-10 15:09:44,237 - app_post - INFO - Cached 100 notes for user_001
+2025-11-10 15:09:44,238 - app_post - INFO - [POST-OPT] Homepage ready for user_001: 10 notes in 9.21ms
+2025-11-10 15:09:44,238 - app_post - INFO - Cached 100 notes for user_001
+2025-11-10 15:09:44,238 - app_post - INFO - Cached 100 notes for user_002
+2025-11-10 15:09:44,238 - app_post - INFO - [POST-OPT] Homepage ready for user_002: 10 notes in 8.92ms
+2025-11-10 15:09:44,238 - app_post - INFO - [POST-OPT] Homepage ready for user_003: 10 notes in 2.74ms
+2025-11-10 15:09:44,238 - app_post - INFO - Cached 100 notes for user_002
+2025-11-10 15:09:44,239 - app_post - INFO - [POST-OPT] Homepage ready for user_002: 10 notes in 8.55ms
+2025-11-10 15:09:44,239 - app_post - INFO - Cached 100 notes for user_003
+2025-11-10 15:09:44,239 - app_post - INFO - [POST-OPT] Homepage ready for user_003: 10 notes in 8.45ms
+2025-11-10 15:09:44,239 - app_post - INFO - [POST-OPT] Homepage ready for user_001: 10 notes in 9.24ms
+2025-11-10 15:09:44,240 - app_post - INFO - [POST-OPT] Homepage ready for user_001: 10 notes in 9.21ms
+2025-11-10 15:09:44,240 - app_post - INFO - Cached 100 notes for user_002
+2025-11-10 15:09:44,240 - app_post - INFO - [POST-OPT] Homepage ready for user_002: 10 notes in 10.31ms
+2025-11-10 15:09:44,240 - app_post - INFO - Cached 100 notes for user_004
+2025-11-10 15:09:44,240 - app_post - INFO - [POST-OPT] Homepage ready for user_004: 10 notes in 6.49ms
+2025-11-10 15:09:44,240 - app_post - INFO - Cached 100 notes for user_005
+2025-11-10 15:09:44,241 - app_post - INFO - Cached 100 notes for user_005
+2025-11-10 15:09:44,241 - app_post - INFO - [POST-OPT] Homepage ready for user_005: 10 notes in 4.23ms
+2025-11-10 15:09:44,241 - app_post - INFO - Cached 100 notes for user_005
+2025-11-10 15:09:44,241 - app_post - INFO - [POST-OPT] Homepage ready for user_005: 10 notes in 4.30ms
+2025-11-10 15:09:44,241 - app_post - INFO - [POST-OPT] Homepage ready for user_004: 10 notes in 6.08ms
+2025-11-10 15:09:44,242 - app_post - INFO - [POST-OPT] Homepage ready for user_005: 10 notes in 4.74ms
+2025-11-10 15:09:44,242 - app_post - INFO - [POST-OPT] Homepage ready for user_004: 10 notes in 7.15ms
+2025-11-10 15:09:44,242 - app_post - INFO - [POST-OPT] Homepage ready for user_003: 10 notes in 5.99ms
+2025-11-10 15:09:44,242 - __main__ - INFO - RESULT: 15/15 requests succeeded
+2025-11-10 15:09:44,243 - __main__ - INFO - RESULT: Success rate = 100.0%
+2025-11-10 15:09:44,243 - __main__ - INFO - RESULT: Avg load time = 7.04ms
+2025-11-10 15:09:44,243 - __main__ - INFO - RESULT: Throughput = 1014.82 req/s
+2025-11-10 15:09:44,243 - __main__ - INFO - RESULT: Total time = 14.78ms
+2025-11-10 15:09:44,243 - __main__ - INFO - STATUS: PASS
+2025-11-10 15:09:44,243 - __main__ - INFO - 
+============================================================
+2025-11-10 15:09:44,243 - __main__ - INFO - TEST CASE 4: Edge Case - Empty Dataset
+2025-11-10 15:09:44,243 - __main__ - INFO - ============================================================
+2025-11-10 15:09:44,243 - app_post - INFO - Initializing PostOptimizedNoteApp with page_size=10
+2025-11-10 15:09:44,243 - app_post - INFO - [POST-OPT] Fetching homepage for user user_001, page 1
+2025-11-10 15:09:44,243 - app_post - INFO - [POST-OPT] Loading notes from data/notes_empty.json
+2025-11-10 15:09:44,245 - app_post - INFO - [POST-OPT] Loaded 0 notes into memory
+2025-11-10 15:09:44,245 - app_post - INFO - Cached 0 notes for user_001
+2025-11-10 15:09:44,245 - app_post - INFO - [POST-OPT] Homepage ready for user_001: 0 notes in 2.08ms
+2025-11-10 15:09:44,246 - __main__ - INFO - RESULT: Load time = 2.26ms (threshold: 100ms)
+2025-11-10 15:09:44,246 - __main__ - INFO - RESULT: Notes returned = 0
+2025-11-10 15:09:44,246 - __main__ - INFO - STATUS: PASS
+2025-11-10 15:09:44,246 - __main__ - INFO - 
+============================================================
+2025-11-10 15:09:44,246 - __main__ - INFO - TEST CASE 5: Pagination with Lazy Loading (5000+ notes)
+2025-11-10 15:09:44,246 - __main__ - INFO - ============================================================
+2025-11-10 15:09:44,246 - app_post - INFO - Initializing PostOptimizedNoteApp with page_size=20
+2025-11-10 15:09:44,246 - app_post - INFO - [POST-OPT] Fetching homepage for user user_001, page 1
+2025-11-10 15:09:44,246 - app_post - INFO - [POST-OPT] Loading notes from data/notes_large.json
+2025-11-10 15:09:44,269 - app_post - INFO - [POST-OPT] Loaded 10000 notes into memory
+2025-11-10 15:09:44,270 - app_post - INFO - Cached 1000 notes for user_001
+2025-11-10 15:09:44,270 - app_post - INFO - [POST-OPT] Homepage ready for user_001: 20 notes in 23.61ms
+2025-11-10 15:09:44,270 - app_post - INFO - [POST-OPT] Fetching homepage for user user_001, page 2
+2025-11-10 15:09:44,270 - app_post - INFO - [POST-OPT] Homepage ready for user_001: 20 notes in 0.10ms
+2025-11-10 15:09:44,270 - __main__ - INFO - RESULT: First page load = 23.84ms
+2025-11-10 15:09:44,270 - __main__ - INFO - RESULT: Second page load = 0.26ms (from cache)
+2025-11-10 15:09:44,271 - __main__ - INFO - RESULT: Total pages = 50
+2025-11-10 15:09:44,271 - __main__ - INFO - RESULT: Cache stats: {'cache_hits': 1, 'cache_misses': 1, 'hit_rate': 50.0, 'cached_users': 1, 'total_cached_notes': 1000}
+2025-11-10 15:09:44,271 - __main__ - INFO - STATUS: PASS
+2025-11-10 15:09:44,274 - __main__ - INFO - 
+Results saved to logs/results_post.json
+2025-11-10 15:09:44,274 - __main__ - INFO - 
+================================================================================
+2025-11-10 15:09:44,274 - __main__ - INFO - POST-OPTIMIZATION TEST SUMMARY
+2025-11-10 15:09:44,274 - __main__ - INFO - ================================================================================
+2025-11-10 15:09:44,274 - __main__ - INFO - Total Tests: 5
+2025-11-10 15:09:44,274 - __main__ - INFO - Passed: 5
+2025-11-10 15:09:44,274 - __main__ - INFO - Failed: 0
+2025-11-10 15:09:44,274 - __main__ - INFO - Success Rate: 100.0%
+2025-11-10 15:09:44,274 - __main__ - INFO - 
+Detailed Results:
+2025-11-10 15:09:44,274 - __main__ - INFO -   - normal_load_100_notes_paginated: PASS (Load time: 3.1290054321289062ms)
+2025-11-10 15:09:44,274 - __main__ - INFO -   - heavy_load_10k_notes_paginated: PASS (Load time: 24.135351181030273ms)
+2025-11-10 15:09:44,274 - __main__ - INFO -   - concurrent_5_users_1000_notes_paginated: PASS (Load time: N/Ams)
+2025-11-10 15:09:44,274 - __main__ - INFO -   - edge_case_empty_dataset_paginated: PASS (Load time: 2.2606849670410156ms)
+2025-11-10 15:09:44,274 - __main__ - INFO -   - pagination_lazy_loading_5k_notes: PASS (Load time: N/Ams)
