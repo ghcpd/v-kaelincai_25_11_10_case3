@@ -1,0 +1,42 @@
+[
+  {
+    "name": "normal_load",
+    "avg_ms": 3.6823998671025038,
+    "throughput_rps": 271.5620345671069,
+    "mem_rss": 59072512,
+    "cpu_percent": 0.0,
+    "passed": true
+  },
+  {
+    "name": "heavy_load",
+    "avg_ms": 9.134800173342228,
+    "throughput_rps": 109.47146965713223,
+    "mem_rss": 56979456,
+    "cpu_percent": 0.0,
+    "passed": true
+  },
+  {
+    "name": "concurrency_load",
+    "avg_ms": 19.235999998636544,
+    "throughput_rps": 1039.7171969961325,
+    "mem_rss": 66646016,
+    "cpu_percent": 0.0,
+    "passed": true
+  },
+  {
+    "name": "edge_empty",
+    "avg_ms": 7.122499868273735,
+    "throughput_rps": 140.40014299675485,
+    "mem_rss": 54968320,
+    "cpu_percent": 0.0,
+    "passed": true
+  },
+  {
+    "name": "latency_injection",
+    "avg_ms": 105.9920999687165,
+    "throughput_rps": 9.434665416527736,
+    "mem_rss": 53166080,
+    "cpu_percent": 0.0,
+    "passed": true
+  }
+]

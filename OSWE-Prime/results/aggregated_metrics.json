@@ -1,0 +1,52 @@
+[
+  {
+    "name": "normal_load",
+    "pre_ms": 207.5137000065297,
+    "post_ms": 3.6823998671025038,
+    "pre_mem": 44511232,
+    "post_mem": 59072512,
+    "improvement_percent": 98.23,
+    "pre_passed": true,
+    "post_passed": true
+  },
+  {
+    "name": "heavy_load",
+    "pre_ms": 208.6557000875473,
+    "post_ms": 9.134800173342228,
+    "pre_mem": 41848832,
+    "post_mem": 56979456,
+    "improvement_percent": 95.62,
+    "pre_passed": true,
+    "post_passed": true
+  },
+  {
+    "name": "concurrency_load",
+    "pre_ms": 2933.3183400332928,
+    "post_ms": 19.235999998636544,
+    "pre_mem": 56635392,
+    "post_mem": 66646016,
+    "improvement_percent": 99.34,
+    "pre_passed": false,
+    "post_passed": true
+  },
+  {
+    "name": "edge_empty",
+    "pre_ms": 28.386899968609214,
+    "post_ms": 7.122499868273735,
+    "pre_mem": 56754176,
+    "post_mem": 54968320,
+    "improvement_percent": 74.91,
+    "pre_passed": true,
+    "post_passed": true
+  },
+  {
+    "name": "latency_injection",
+    "pre_ms": 308.9404001366347,
+    "post_ms": 105.9920999687165,
+    "pre_mem": 60579840,
+    "post_mem": 53166080,
+    "improvement_percent": 65.69,
+    "pre_passed": true,
+    "post_passed": true
+  }
+]
