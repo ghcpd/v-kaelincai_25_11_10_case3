@@ -1,0 +1,285 @@
+2025-11-10 15:45:52,407 INFO [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5001
+2025-11-10 15:45:52,408 INFO [33mPress CTRL+C to quit[0m
+2025-11-10 15:45:52,702 ERROR Exception on /notes [GET]
+Traceback (most recent call last):
+  File "C:\Users\v-kaelincai\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\flask\app.py", line 2190, in wsgi_app
+    response = self.full_dispatch_request()
+  File "C:\Users\v-kaelincai\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\flask\app.py", line 1486, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+  File "C:\Users\v-kaelincai\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\flask\app.py", line 1484, in full_dispatch_request
+    rv = self.dispatch_request()
+  File "C:\Users\v-kaelincai\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\flask\app.py", line 1469, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "C:\chatWorkspace\Project_A_PreOptimization\src\app_pre.py", line 43, in get_notes
+    with open(DATA_FILE, 'r', encoding='utf-8') as f:
+         ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'data/notes_dataset.json'
+2025-11-10 15:45:52,725 INFO 127.0.0.1 - - [10/Nov/2025 15:45:52] "[35m[1mGET /notes?user_id=user_1&page=1&page_size=1 HTTP/1.1[0m" 500 -
+2025-11-10 15:45:52,730 ERROR Exception on /notes [GET]
+Traceback (most recent call last):
+  File "C:\Users\v-kaelincai\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\flask\app.py", line 2190, in wsgi_app
+    response = self.full_dispatch_request()
+  File "C:\Users\v-kaelincai\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\flask\app.py", line 1486, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+  File "C:\Users\v-kaelincai\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\flask\app.py", line 1484, in full_dispatch_request
+    rv = self.dispatch_request()
+  File "C:\Users\v-kaelincai\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\flask\app.py", line 1469, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "C:\chatWorkspace\Project_A_PreOptimization\src\app_pre.py", line 43, in get_notes
+    with open(DATA_FILE, 'r', encoding='utf-8') as f:
+         ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'data/notes_dataset.json'
+2025-11-10 15:45:52,731 INFO 127.0.0.1 - - [10/Nov/2025 15:45:52] "[35m[1mGET /notes?user_id=user_1&page=1&page_size=10 HTTP/1.1[0m" 500 -
+2025-11-10 15:46:30,579 INFO [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5001
+2025-11-10 15:46:30,579 INFO [33mPress CTRL+C to quit[0m
+2025-11-10 15:48:07,962 INFO [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5001
+2025-11-10 15:48:07,962 INFO [33mPress CTRL+C to quit[0m
+2025-11-10 15:48:08,036 ERROR Exception on /notes [GET]
+Traceback (most recent call last):
+  File "C:\Users\v-kaelincai\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\flask\app.py", line 2190, in wsgi_app
+    response = self.full_dispatch_request()
+  File "C:\Users\v-kaelincai\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\flask\app.py", line 1486, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+  File "C:\Users\v-kaelincai\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\flask\app.py", line 1484, in full_dispatch_request
+    rv = self.dispatch_request()
+  File "C:\Users\v-kaelincai\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\flask\app.py", line 1469, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "C:\chatWorkspace\Project_A_PreOptimization\src\app_pre.py", line 43, in get_notes
+    with open(DATA_FILE, 'r', encoding='utf-8') as f:
+         ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'data/notes_dataset.json'
+2025-11-10 15:48:08,040 INFO 127.0.0.1 - - [10/Nov/2025 15:48:08] "[35m[1mGET /notes?user_id=user_1&page=1&page_size=1 HTTP/1.1[0m" 500 -
+2025-11-10 15:48:08,043 ERROR Exception on /notes [GET]
+Traceback (most recent call last):
+  File "C:\Users\v-kaelincai\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\flask\app.py", line 2190, in wsgi_app
+    response = self.full_dispatch_request()
+  File "C:\Users\v-kaelincai\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\flask\app.py", line 1486, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+  File "C:\Users\v-kaelincai\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\flask\app.py", line 1484, in full_dispatch_request
+    rv = self.dispatch_request()
+  File "C:\Users\v-kaelincai\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\flask\app.py", line 1469, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "C:\chatWorkspace\Project_A_PreOptimization\src\app_pre.py", line 43, in get_notes
+    with open(DATA_FILE, 'r', encoding='utf-8') as f:
+         ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'data/notes_dataset.json'
+2025-11-10 15:48:08,044 INFO 127.0.0.1 - - [10/Nov/2025 15:48:08] "[35m[1mGET /notes?user_id=user_1&page=1&page_size=10 HTTP/1.1[0m" 500 -
+2025-11-10 15:48:49,910 INFO [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5001
+2025-11-10 15:48:49,910 INFO [33mPress CTRL+C to quit[0m
+2025-11-10 15:48:49,948 INFO user_id=user_1 page=1 page_size=1 load_time_ms=31 notes_count=1038
+2025-11-10 15:48:49,950 INFO 127.0.0.1 - - [10/Nov/2025 15:48:49] "GET /notes?user_id=user_1&page=1&page_size=1 HTTP/1.1" 200 -
+2025-11-10 15:48:49,998 INFO user_id=user_1 page=1 page_size=10 load_time_ms=43 notes_count=1038
+2025-11-10 15:48:49,999 INFO 127.0.0.1 - - [10/Nov/2025 15:48:49] "GET /notes?user_id=user_1&page=1&page_size=10 HTTP/1.1" 200 -
+2025-11-10 15:48:50,134 INFO user_id=user_2 page=1 page_size=10 load_time_ms=30 notes_count=1006
+2025-11-10 15:48:50,135 INFO 127.0.0.1 - - [10/Nov/2025 15:48:50] "GET /notes?user_id=user_2&page=1&page_size=10 HTTP/1.1" 200 -
+2025-11-10 15:48:50,329 INFO user_id=user_3 page=1 page_size=10 load_time_ms=72 notes_count=1017
+2025-11-10 15:48:50,330 INFO 127.0.0.1 - - [10/Nov/2025 15:48:50] "GET /notes?user_id=user_3&page=1&page_size=10 HTTP/1.1" 200 -
+2025-11-10 15:48:50,336 INFO user_id=user_3 page=1 page_size=10 load_time_ms=93 notes_count=1017
+2025-11-10 15:48:50,344 INFO user_id=user_3 page=1 page_size=10 load_time_ms=101 notes_count=1017
+2025-11-10 15:48:50,345 INFO 127.0.0.1 - - [10/Nov/2025 15:48:50] "GET /notes?user_id=user_3&page=1&page_size=10 HTTP/1.1" 200 -
+2025-11-10 15:48:50,347 INFO 127.0.0.1 - - [10/Nov/2025 15:48:50] "GET /notes?user_id=user_3&page=1&page_size=10 HTTP/1.1" 200 -
+2025-11-10 15:48:50,376 INFO user_id=user_3 page=1 page_size=10 load_time_ms=92 notes_count=1017
+2025-11-10 15:48:50,400 INFO 127.0.0.1 - - [10/Nov/2025 15:48:50] "GET /notes?user_id=user_3&page=1&page_size=10 HTTP/1.1" 200 -
+2025-11-10 15:48:50,409 INFO user_id=user_3 page=1 page_size=10 load_time_ms=75 notes_count=1017
+2025-11-10 15:48:50,410 INFO 127.0.0.1 - - [10/Nov/2025 15:48:50] "GET /notes?user_id=user_3&page=1&page_size=10 HTTP/1.1" 200 -
+2025-11-10 15:48:50,441 INFO user_id=user_3 page=1 page_size=10 load_time_ms=64 notes_count=1017
+2025-11-10 15:48:50,442 INFO 127.0.0.1 - - [10/Nov/2025 15:48:50] "GET /notes?user_id=user_3&page=1&page_size=10 HTTP/1.1" 200 -
+2025-11-10 15:48:50,486 INFO user_id=user_3 page=1 page_size=10 load_time_ms=73 notes_count=1017
+2025-11-10 15:48:50,487 INFO 127.0.0.1 - - [10/Nov/2025 15:48:50] "GET /notes?user_id=user_3&page=1&page_size=10 HTTP/1.1" 200 -
+2025-11-10 15:48:50,504 INFO user_id=user_3 page=1 page_size=10 load_time_ms=92 notes_count=1017
+2025-11-10 15:48:50,504 INFO 127.0.0.1 - - [10/Nov/2025 15:48:50] "GET /notes?user_id=user_3&page=1&page_size=10 HTTP/1.1" 200 -
+2025-11-10 15:48:50,583 INFO user_id=user_3 page=1 page_size=10 load_time_ms=95 notes_count=1017
+2025-11-10 15:48:50,583 INFO 127.0.0.1 - - [10/Nov/2025 15:48:50] "GET /notes?user_id=user_3&page=1&page_size=10 HTTP/1.1" 200 -
+2025-11-10 15:48:50,585 INFO user_id=user_3 page=1 page_size=10 load_time_ms=172 notes_count=1017
+2025-11-10 15:48:50,585 INFO 127.0.0.1 - - [10/Nov/2025 15:48:50] "GET /notes?user_id=user_3&page=1&page_size=10 HTTP/1.1" 200 -
+2025-11-10 15:48:50,613 INFO user_id=user_3 page=1 page_size=10 load_time_ms=167 notes_count=1017
+2025-11-10 15:48:50,614 INFO 127.0.0.1 - - [10/Nov/2025 15:48:50] "GET /notes?user_id=user_3&page=1&page_size=10 HTTP/1.1" 200 -
+2025-11-10 15:48:50,632 INFO user_id=user_3 page=1 page_size=10 load_time_ms=186 notes_count=1017
+2025-11-10 15:48:50,632 INFO 127.0.0.1 - - [10/Nov/2025 15:48:50] "GET /notes?user_id=user_3&page=1&page_size=10 HTTP/1.1" 200 -
+2025-11-10 15:48:50,662 INFO user_id=user_3 page=1 page_size=10 load_time_ms=215 notes_count=1017
+2025-11-10 15:48:50,662 INFO 127.0.0.1 - - [10/Nov/2025 15:48:50] "GET /notes?user_id=user_3&page=1&page_size=10 HTTP/1.1" 200 -
+2025-11-10 15:48:50,709 INFO user_id=user_3 page=1 page_size=10 load_time_ms=59 notes_count=1017
+2025-11-10 15:48:50,710 INFO 127.0.0.1 - - [10/Nov/2025 15:48:50] "GET /notes?user_id=user_3&page=1&page_size=10 HTTP/1.1" 200 -
+2025-11-10 15:48:50,732 INFO user_id=user_3 page=1 page_size=10 load_time_ms=166 notes_count=1017
+2025-11-10 15:48:50,733 INFO 127.0.0.1 - - [10/Nov/2025 15:48:50] "GET /notes?user_id=user_3&page=1&page_size=10 HTTP/1.1" 200 -
+2025-11-10 15:48:50,798 INFO user_id=user_3 page=1 page_size=10 load_time_ms=62 notes_count=1017
+2025-11-10 15:48:50,798 INFO 127.0.0.1 - - [10/Nov/2025 15:48:50] "GET /notes?user_id=user_3&page=1&page_size=10 HTTP/1.1" 200 -
+2025-11-10 15:48:50,798 INFO user_id=user_3 page=1 page_size=10 load_time_ms=99 notes_count=1017
+2025-11-10 15:48:50,799 INFO 127.0.0.1 - - [10/Nov/2025 15:48:50] "GET /notes?user_id=user_3&page=1&page_size=10 HTTP/1.1" 200 -
+2025-11-10 15:48:50,844 INFO user_id=user_3 page=1 page_size=10 load_time_ms=110 notes_count=1017
+2025-11-10 15:48:50,844 INFO 127.0.0.1 - - [10/Nov/2025 15:48:50] "GET /notes?user_id=user_3&page=1&page_size=10 HTTP/1.1" 200 -
+2025-11-10 15:48:50,863 INFO user_id=user_3 page=1 page_size=10 load_time_ms=96 notes_count=1017
+2025-11-10 15:48:50,863 INFO 127.0.0.1 - - [10/Nov/2025 15:48:50] "GET /notes?user_id=user_3&page=1&page_size=10 HTTP/1.1" 200 -
+2025-11-10 15:48:50,891 INFO user_id=user_3 page=1 page_size=10 load_time_ms=156 notes_count=1017
+2025-11-10 15:48:50,891 INFO 127.0.0.1 - - [10/Nov/2025 15:48:50] "GET /notes?user_id=user_3&page=1&page_size=10 HTTP/1.1" 200 -
+2025-11-10 15:48:51,023 INFO user_id=no_such_user page=1 page_size=10 load_time_ms=23 notes_count=0
+2025-11-10 15:48:51,023 INFO 127.0.0.1 - - [10/Nov/2025 15:48:51] "GET /notes?user_id=no_such_user&page=1&page_size=10 HTTP/1.1" 200 -
+2025-11-10 15:48:51,271 INFO user_id=user_1 page=1 page_size=10 load_time_ms=142 notes_count=1038
+2025-11-10 15:48:51,271 INFO 127.0.0.1 - - [10/Nov/2025 15:48:51] "GET /notes?user_id=user_1&page=1&page_size=10&latency_ms=100 HTTP/1.1" 200 -
+2025-11-10 15:49:20,636 INFO [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5001
+2025-11-10 15:49:20,636 INFO [33mPress CTRL+C to quit[0m
+2025-11-10 15:49:20,857 INFO user_id=user_1 page=1 page_size=1 load_time_ms=188 notes_count=1038
+2025-11-10 15:49:20,858 INFO 127.0.0.1 - - [10/Nov/2025 15:49:20] "GET /notes?user_id=user_1&page=1&page_size=1 HTTP/1.1" 200 -
+2025-11-10 15:49:21,062 INFO user_id=user_1 page=1 page_size=10 load_time_ms=199 notes_count=1038
+2025-11-10 15:49:21,063 INFO 127.0.0.1 - - [10/Nov/2025 15:49:21] "GET /notes?user_id=user_1&page=1&page_size=10 HTTP/1.1" 200 -
+2025-11-10 15:49:21,366 INFO user_id=user_2 page=1 page_size=10 load_time_ms=196 notes_count=1006
+2025-11-10 15:49:21,367 INFO 127.0.0.1 - - [10/Nov/2025 15:49:21] "GET /notes?user_id=user_2&page=1&page_size=10 HTTP/1.1" 200 -
+2025-11-10 15:49:22,123 INFO user_id=user_3 page=1 page_size=10 load_time_ms=647 notes_count=1017
+2025-11-10 15:49:22,124 INFO 127.0.0.1 - - [10/Nov/2025 15:49:22] "GET /notes?user_id=user_3&page=1&page_size=10 HTTP/1.1" 200 -
+2025-11-10 15:49:22,278 INFO user_id=user_3 page=1 page_size=10 load_time_ms=804 notes_count=1017
+2025-11-10 15:49:22,278 INFO 127.0.0.1 - - [10/Nov/2025 15:49:22] "GET /notes?user_id=user_3&page=1&page_size=10 HTTP/1.1" 200 -
+2025-11-10 15:49:22,299 INFO user_id=user_3 page=1 page_size=10 load_time_ms=782 notes_count=1017
+2025-11-10 15:49:22,300 INFO 127.0.0.1 - - [10/Nov/2025 15:49:22] "GET /notes?user_id=user_3&page=1&page_size=10 HTTP/1.1" 200 -
+2025-11-10 15:49:22,425 INFO user_id=user_3 page=1 page_size=10 load_time_ms=708 notes_count=1017
+2025-11-10 15:49:22,426 INFO 127.0.0.1 - - [10/Nov/2025 15:49:22] "GET /notes?user_id=user_3&page=1&page_size=10 HTTP/1.1" 200 -
+2025-11-10 15:49:22,792 INFO user_id=user_3 page=1 page_size=10 load_time_ms=687 notes_count=1017
+2025-11-10 15:49:22,792 INFO 127.0.0.1 - - [10/Nov/2025 15:49:22] "GET /notes?user_id=user_3&page=1&page_size=10 HTTP/1.1" 200 -
+2025-11-10 15:49:23,018 INFO user_id=user_3 page=1 page_size=10 load_time_ms=1052 notes_count=1017
+2025-11-10 15:49:23,019 INFO 127.0.0.1 - - [10/Nov/2025 15:49:23] "GET /notes?user_id=user_3&page=1&page_size=10 HTTP/1.1" 200 -
+2025-11-10 15:49:23,498 INFO user_id=user_3 page=1 page_size=10 load_time_ms=881 notes_count=1017
+2025-11-10 15:49:23,498 INFO 127.0.0.1 - - [10/Nov/2025 15:49:23] "GET /notes?user_id=user_3&page=1&page_size=10 HTTP/1.1" 200 -
+2025-11-10 15:49:23,769 INFO user_id=user_3 page=1 page_size=10 load_time_ms=1435 notes_count=1017
+2025-11-10 15:49:23,770 INFO 127.0.0.1 - - [10/Nov/2025 15:49:23] "GET /notes?user_id=user_3&page=1&page_size=10 HTTP/1.1" 200 -
+2025-11-10 15:49:23,961 INFO user_id=user_3 page=1 page_size=10 load_time_ms=1210 notes_count=1017
+2025-11-10 15:49:23,961 INFO 127.0.0.1 - - [10/Nov/2025 15:49:23] "GET /notes?user_id=user_3&page=1&page_size=10 HTTP/1.1" 200 -
+2025-11-10 15:49:24,076 INFO user_id=user_3 page=1 page_size=10 load_time_ms=1626 notes_count=1017
+2025-11-10 15:49:24,077 INFO 127.0.0.1 - - [10/Nov/2025 15:49:24] "GET /notes?user_id=user_3&page=1&page_size=10 HTTP/1.1" 200 -
+2025-11-10 15:49:24,581 INFO user_id=user_3 page=1 page_size=10 load_time_ms=1564 notes_count=1017
+2025-11-10 15:49:24,618 INFO 127.0.0.1 - - [10/Nov/2025 15:49:24] "GET /notes?user_id=user_3&page=1&page_size=10 HTTP/1.1" 200 -
+2025-11-10 15:49:24,916 INFO user_id=user_3 page=1 page_size=10 load_time_ms=1665 notes_count=1017
+2025-11-10 15:49:24,967 INFO 127.0.0.1 - - [10/Nov/2025 15:49:24] "GET /notes?user_id=user_3&page=1&page_size=10 HTTP/1.1" 200 -
+2025-11-10 15:49:25,056 INFO user_id=user_3 page=1 page_size=10 load_time_ms=1094 notes_count=1017
+2025-11-10 15:49:25,057 INFO 127.0.0.1 - - [10/Nov/2025 15:49:25] "GET /notes?user_id=user_3&page=1&page_size=10 HTTP/1.1" 200 -
+2025-11-10 15:49:25,144 INFO user_id=user_3 page=1 page_size=10 load_time_ms=1893 notes_count=1017
+2025-11-10 15:49:25,144 INFO 127.0.0.1 - - [10/Nov/2025 15:49:25] "GET /notes?user_id=user_3&page=1&page_size=10 HTTP/1.1" 200 -
+2025-11-10 15:49:25,294 INFO user_id=user_3 page=1 page_size=10 load_time_ms=1726 notes_count=1017
+2025-11-10 15:49:25,294 INFO 127.0.0.1 - - [10/Nov/2025 15:49:25] "GET /notes?user_id=user_3&page=1&page_size=10 HTTP/1.1" 200 -
+2025-11-10 15:49:25,503 INFO user_id=user_3 page=1 page_size=10 load_time_ms=703 notes_count=1017
+2025-11-10 15:49:25,504 INFO 127.0.0.1 - - [10/Nov/2025 15:49:25] "GET /notes?user_id=user_3&page=1&page_size=10 HTTP/1.1" 200 -
+2025-11-10 15:49:25,742 INFO user_id=user_3 page=1 page_size=10 load_time_ms=1408 notes_count=1017
+2025-11-10 15:49:25,743 INFO 127.0.0.1 - - [10/Nov/2025 15:49:25] "GET /notes?user_id=user_3&page=1&page_size=10 HTTP/1.1" 200 -
+2025-11-10 15:49:25,924 INFO user_id=user_3 page=1 page_size=10 load_time_ms=1724 notes_count=1017
+2025-11-10 15:49:25,925 INFO 127.0.0.1 - - [10/Nov/2025 15:49:25] "GET /notes?user_id=user_3&page=1&page_size=10 HTTP/1.1" 200 -
+2025-11-10 15:49:26,132 INFO user_id=user_3 page=1 page_size=10 load_time_ms=2050 notes_count=1017
+2025-11-10 15:49:26,132 INFO 127.0.0.1 - - [10/Nov/2025 15:49:26] "GET /notes?user_id=user_3&page=1&page_size=10 HTTP/1.1" 200 -
+2025-11-10 15:49:26,144 INFO user_id=user_3 page=1 page_size=10 load_time_ms=693 notes_count=1017
+2025-11-10 15:49:26,144 INFO 127.0.0.1 - - [10/Nov/2025 15:49:26] "GET /notes?user_id=user_3&page=1&page_size=10 HTTP/1.1" 200 -
+2025-11-10 15:49:26,277 INFO user_id=no_such_user page=1 page_size=10 load_time_ms=23 notes_count=0
+2025-11-10 15:49:26,277 INFO 127.0.0.1 - - [10/Nov/2025 15:49:26] "GET /notes?user_id=no_such_user&page=1&page_size=10 HTTP/1.1" 200 -
+2025-11-10 15:49:26,685 INFO user_id=user_1 page=1 page_size=10 load_time_ms=300 notes_count=1038
+2025-11-10 15:49:26,685 INFO 127.0.0.1 - - [10/Nov/2025 15:49:26] "GET /notes?user_id=user_1&page=1&page_size=10&latency_ms=100 HTTP/1.1" 200 -
+2025-11-10 15:51:03,195 INFO [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5001
+2025-11-10 15:51:03,195 INFO [33mPress CTRL+C to quit[0m
+2025-11-10 15:51:03,414 INFO user_id=user_1 page=1 page_size=1 load_time_ms=194 notes_count=1038
+2025-11-10 15:51:03,415 INFO 127.0.0.1 - - [10/Nov/2025 15:51:03] "GET /notes?user_id=user_1&page=1&page_size=1 HTTP/1.1" 200 -
+2025-11-10 15:51:03,615 INFO user_id=user_1 page=1 page_size=10 load_time_ms=196 notes_count=1038
+2025-11-10 15:51:03,616 INFO 127.0.0.1 - - [10/Nov/2025 15:51:03] "GET /notes?user_id=user_1&page=1&page_size=10 HTTP/1.1" 200 -
+2025-11-10 15:51:03,927 INFO user_id=user_2 page=1 page_size=10 load_time_ms=203 notes_count=1006
+2025-11-10 15:51:03,928 INFO 127.0.0.1 - - [10/Nov/2025 15:51:03] "GET /notes?user_id=user_2&page=1&page_size=10 HTTP/1.1" 200 -
+2025-11-10 15:51:05,085 INFO user_id=user_3 page=1 page_size=10 load_time_ms=1045 notes_count=1017
+2025-11-10 15:51:05,086 INFO 127.0.0.1 - - [10/Nov/2025 15:51:05] "GET /notes?user_id=user_3&page=1&page_size=10 HTTP/1.1" 200 -
+2025-11-10 15:51:05,130 INFO user_id=user_3 page=1 page_size=10 load_time_ms=1088 notes_count=1017
+2025-11-10 15:51:05,131 INFO 127.0.0.1 - - [10/Nov/2025 15:51:05] "GET /notes?user_id=user_3&page=1&page_size=10 HTTP/1.1" 200 -
+2025-11-10 15:51:05,341 INFO user_id=user_3 page=1 page_size=10 load_time_ms=941 notes_count=1017
+2025-11-10 15:51:05,342 INFO 127.0.0.1 - - [10/Nov/2025 15:51:05] "GET /notes?user_id=user_3&page=1&page_size=10 HTTP/1.1" 200 -
+2025-11-10 15:51:05,362 INFO user_id=user_3 page=1 page_size=10 load_time_ms=1245 notes_count=1017
+2025-11-10 15:51:05,362 INFO 127.0.0.1 - - [10/Nov/2025 15:51:05] "GET /notes?user_id=user_3&page=1&page_size=10 HTTP/1.1" 200 -
+2025-11-10 15:51:05,476 INFO user_id=user_3 page=1 page_size=10 load_time_ms=1406 notes_count=1017
+2025-11-10 15:51:05,476 INFO 127.0.0.1 - - [10/Nov/2025 15:51:05] "GET /notes?user_id=user_3&page=1&page_size=10 HTTP/1.1" 200 -
+2025-11-10 15:51:05,553 INFO user_id=user_3 page=1 page_size=10 load_time_ms=1495 notes_count=1017
+2025-11-10 15:51:05,554 INFO 127.0.0.1 - - [10/Nov/2025 15:51:05] "GET /notes?user_id=user_3&page=1&page_size=10 HTTP/1.1" 200 -
+2025-11-10 15:51:06,036 INFO user_id=user_3 page=1 page_size=10 load_time_ms=1352 notes_count=1017
+2025-11-10 15:51:06,037 INFO 127.0.0.1 - - [10/Nov/2025 15:51:06] "GET /notes?user_id=user_3&page=1&page_size=10 HTTP/1.1" 200 -
+2025-11-10 15:51:06,272 INFO user_id=user_3 page=1 page_size=10 load_time_ms=938 notes_count=1017
+2025-11-10 15:51:06,273 INFO 127.0.0.1 - - [10/Nov/2025 15:51:06] "GET /notes?user_id=user_3&page=1&page_size=10 HTTP/1.1" 200 -
+2025-11-10 15:51:06,914 INFO user_id=user_3 page=1 page_size=10 load_time_ms=1517 notes_count=1017
+2025-11-10 15:51:06,915 INFO 127.0.0.1 - - [10/Nov/2025 15:51:06] "GET /notes?user_id=user_3&page=1&page_size=10 HTTP/1.1" 200 -
+2025-11-10 15:51:06,945 INFO user_id=user_3 page=1 page_size=10 load_time_ms=966 notes_count=1017
+2025-11-10 15:51:06,946 INFO 127.0.0.1 - - [10/Nov/2025 15:51:06] "GET /notes?user_id=user_3&page=1&page_size=10 HTTP/1.1" 200 -
+2025-11-10 15:51:07,066 INFO user_id=user_3 page=1 page_size=10 load_time_ms=1298 notes_count=1017
+2025-11-10 15:51:07,083 INFO 127.0.0.1 - - [10/Nov/2025 15:51:07] "GET /notes?user_id=user_3&page=1&page_size=10 HTTP/1.1" 200 -
+2025-11-10 15:51:07,147 INFO user_id=user_3 page=1 page_size=10 load_time_ms=1510 notes_count=1017
+2025-11-10 15:51:07,147 INFO 127.0.0.1 - - [10/Nov/2025 15:51:07] "GET /notes?user_id=user_3&page=1&page_size=10 HTTP/1.1" 200 -
+2025-11-10 15:51:07,297 INFO user_id=user_3 page=1 page_size=10 load_time_ms=2013 notes_count=1017
+2025-11-10 15:51:07,297 INFO 127.0.0.1 - - [10/Nov/2025 15:51:07] "GET /notes?user_id=user_3&page=1&page_size=10 HTTP/1.1" 200 -
+2025-11-10 15:51:07,551 INFO user_id=user_3 page=1 page_size=10 load_time_ms=604 notes_count=1017
+2025-11-10 15:51:07,552 INFO 127.0.0.1 - - [10/Nov/2025 15:51:07] "GET /notes?user_id=user_3&page=1&page_size=10 HTTP/1.1" 200 -
+2025-11-10 15:51:07,587 INFO user_id=user_3 page=1 page_size=10 load_time_ms=1136 notes_count=1017
+2025-11-10 15:51:07,588 INFO 127.0.0.1 - - [10/Nov/2025 15:51:07] "GET /notes?user_id=user_3&page=1&page_size=10 HTTP/1.1" 200 -
+2025-11-10 15:51:07,737 INFO user_id=user_3 page=1 page_size=10 load_time_ms=669 notes_count=1017
+2025-11-10 15:51:07,737 INFO 127.0.0.1 - - [10/Nov/2025 15:51:07] "GET /notes?user_id=user_3&page=1&page_size=10 HTTP/1.1" 200 -
+2025-11-10 15:51:08,492 INFO user_id=user_3 page=1 page_size=10 load_time_ms=875 notes_count=1017
+2025-11-10 15:51:08,492 INFO 127.0.0.1 - - [10/Nov/2025 15:51:08] "GET /notes?user_id=user_3&page=1&page_size=10 HTTP/1.1" 200 -
+2025-11-10 15:51:08,508 INFO user_id=user_3 page=1 page_size=10 load_time_ms=1208 notes_count=1017
+2025-11-10 15:51:08,508 INFO 127.0.0.1 - - [10/Nov/2025 15:51:08] "GET /notes?user_id=user_3&page=1&page_size=10 HTTP/1.1" 200 -
+2025-11-10 15:51:08,578 INFO user_id=user_3 page=1 page_size=10 load_time_ms=894 notes_count=1017
+2025-11-10 15:51:08,579 INFO 127.0.0.1 - - [10/Nov/2025 15:51:08] "GET /notes?user_id=user_3&page=1&page_size=10 HTTP/1.1" 200 -
+2025-11-10 15:51:08,649 INFO user_id=user_3 page=1 page_size=10 load_time_ms=932 notes_count=1017
+2025-11-10 15:51:08,650 INFO 127.0.0.1 - - [10/Nov/2025 15:51:08] "GET /notes?user_id=user_3&page=1&page_size=10 HTTP/1.1" 200 -
+2025-11-10 15:51:08,782 INFO user_id=no_such_user page=1 page_size=10 load_time_ms=24 notes_count=0
+2025-11-10 15:51:08,782 INFO 127.0.0.1 - - [10/Nov/2025 15:51:08] "GET /notes?user_id=no_such_user&page=1&page_size=10 HTTP/1.1" 200 -
+2025-11-10 15:51:09,186 INFO user_id=user_1 page=1 page_size=10 load_time_ms=295 notes_count=1038
+2025-11-10 15:51:09,187 INFO 127.0.0.1 - - [10/Nov/2025 15:51:09] "GET /notes?user_id=user_1&page=1&page_size=10&latency_ms=100 HTTP/1.1" 200 -
+2025-11-10 15:52:09,683 INFO [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5001
+2025-11-10 15:52:09,683 INFO [33mPress CTRL+C to quit[0m
+2025-11-10 15:52:09,947 INFO user_id=user_1 page=1 page_size=1 load_time_ms=211 notes_count=1038
+2025-11-10 15:52:09,948 INFO 127.0.0.1 - - [10/Nov/2025 15:52:09] "GET /notes?user_id=user_1&page=1&page_size=1 HTTP/1.1" 200 -
+2025-11-10 15:52:10,155 INFO user_id=user_1 page=1 page_size=10 load_time_ms=202 notes_count=1038
+2025-11-10 15:52:10,156 INFO 127.0.0.1 - - [10/Nov/2025 15:52:10] "GET /notes?user_id=user_1&page=1&page_size=10 HTTP/1.1" 200 -
+2025-11-10 15:52:10,464 INFO user_id=user_2 page=1 page_size=10 load_time_ms=203 notes_count=1006
+2025-11-10 15:52:10,465 INFO 127.0.0.1 - - [10/Nov/2025 15:52:10] "GET /notes?user_id=user_2&page=1&page_size=10 HTTP/1.1" 200 -
+2025-11-10 15:52:10,997 INFO user_id=user_3 page=1 page_size=10 load_time_ms=423 notes_count=1017
+2025-11-10 15:52:10,997 INFO 127.0.0.1 - - [10/Nov/2025 15:52:10] "GET /notes?user_id=user_3&page=1&page_size=10 HTTP/1.1" 200 -
+2025-11-10 15:52:12,001 INFO user_id=user_3 page=1 page_size=10 load_time_ms=1429 notes_count=1017
+2025-11-10 15:52:12,002 INFO 127.0.0.1 - - [10/Nov/2025 15:52:12] "GET /notes?user_id=user_3&page=1&page_size=10 HTTP/1.1" 200 -
+2025-11-10 15:52:12,093 INFO user_id=user_3 page=1 page_size=10 load_time_ms=1459 notes_count=1017
+2025-11-10 15:52:12,094 INFO 127.0.0.1 - - [10/Nov/2025 15:52:12] "GET /notes?user_id=user_3&page=1&page_size=10 HTTP/1.1" 200 -
+2025-11-10 15:52:12,306 INFO user_id=user_3 page=1 page_size=10 load_time_ms=1308 notes_count=1017
+2025-11-10 15:52:12,306 INFO 127.0.0.1 - - [10/Nov/2025 15:52:12] "GET /notes?user_id=user_3&page=1&page_size=10 HTTP/1.1" 200 -
+2025-11-10 15:52:12,371 INFO user_id=user_3 page=1 page_size=10 load_time_ms=1703 notes_count=1017
+2025-11-10 15:52:12,372 INFO 127.0.0.1 - - [10/Nov/2025 15:52:12] "GET /notes?user_id=user_3&page=1&page_size=10 HTTP/1.1" 200 -
+2025-11-10 15:52:12,397 INFO user_id=user_3 page=1 page_size=10 load_time_ms=1663 notes_count=1017
+2025-11-10 15:52:12,398 INFO 127.0.0.1 - - [10/Nov/2025 15:52:12] "GET /notes?user_id=user_3&page=1&page_size=10 HTTP/1.1" 200 -
+2025-11-10 15:52:12,476 INFO user_id=user_3 page=1 page_size=10 load_time_ms=1409 notes_count=1017
+2025-11-10 15:52:12,477 INFO 127.0.0.1 - - [10/Nov/2025 15:52:12] "GET /notes?user_id=user_3&page=1&page_size=10 HTTP/1.1" 200 -
+2025-11-10 15:52:12,809 INFO user_id=user_3 page=1 page_size=10 load_time_ms=1243 notes_count=1017
+2025-11-10 15:52:12,810 INFO 127.0.0.1 - - [10/Nov/2025 15:52:12] "GET /notes?user_id=user_3&page=1&page_size=10 HTTP/1.1" 200 -
+2025-11-10 15:52:12,869 INFO user_id=user_3 page=1 page_size=10 load_time_ms=1768 notes_count=1017
+2025-11-10 15:52:12,869 INFO 127.0.0.1 - - [10/Nov/2025 15:52:12] "GET /notes?user_id=user_3&page=1&page_size=10 HTTP/1.1" 200 -
+2025-11-10 15:52:13,127 INFO user_id=user_3 page=1 page_size=10 load_time_ms=1659 notes_count=1017
+2025-11-10 15:52:13,128 INFO 127.0.0.1 - - [10/Nov/2025 15:52:13] "GET /notes?user_id=user_3&page=1&page_size=10 HTTP/1.1" 200 -
+2025-11-10 15:52:13,719 INFO user_id=user_3 page=1 page_size=10 load_time_ms=1202 notes_count=1017
+2025-11-10 15:52:13,720 INFO 127.0.0.1 - - [10/Nov/2025 15:52:13] "GET /notes?user_id=user_3&page=1&page_size=10 HTTP/1.1" 200 -
+2025-11-10 15:52:13,877 INFO user_id=user_3 page=1 page_size=10 load_time_ms=1053 notes_count=1017
+2025-11-10 15:52:13,903 INFO user_id=user_3 page=1 page_size=10 load_time_ms=1303 notes_count=1017
+2025-11-10 15:52:13,967 INFO 127.0.0.1 - - [10/Nov/2025 15:52:13] "GET /notes?user_id=user_3&page=1&page_size=10 HTTP/1.1" 200 -
+2025-11-10 15:52:13,979 INFO user_id=user_3 page=1 page_size=10 load_time_ms=1961 notes_count=1017
+2025-11-10 15:52:14,001 INFO 127.0.0.1 - - [10/Nov/2025 15:52:14] "GET /notes?user_id=user_3&page=1&page_size=10 HTTP/1.1" 200 -
+2025-11-10 15:52:14,206 INFO user_id=user_3 page=1 page_size=10 load_time_ms=1138 notes_count=1017
+2025-11-10 15:52:14,334 INFO 127.0.0.1 - - [10/Nov/2025 15:52:14] "GET /notes?user_id=user_3&page=1&page_size=10 HTTP/1.1" 200 -
+2025-11-10 15:52:14,413 INFO user_id=user_3 page=1 page_size=10 load_time_ms=1051 notes_count=1017
+2025-11-10 15:52:14,473 INFO user_id=user_3 page=1 page_size=10 load_time_ms=1022 notes_count=1017
+2025-11-10 15:52:14,474 INFO 127.0.0.1 - - [10/Nov/2025 15:52:14] "GET /notes?user_id=user_3&page=1&page_size=10 HTTP/1.1" 200 -
+2025-11-10 15:52:14,484 INFO 127.0.0.1 - - [10/Nov/2025 15:52:14] "GET /notes?user_id=user_3&page=1&page_size=10 HTTP/1.1" 200 -
+2025-11-10 15:52:14,567 INFO 127.0.0.1 - - [10/Nov/2025 15:52:14] "GET /notes?user_id=user_3&page=1&page_size=10 HTTP/1.1" 200 -
+2025-11-10 15:52:14,934 INFO user_id=user_3 page=1 page_size=10 load_time_ms=954 notes_count=1017
+2025-11-10 15:52:14,935 INFO 127.0.0.1 - - [10/Nov/2025 15:52:14] "GET /notes?user_id=user_3&page=1&page_size=10 HTTP/1.1" 200 -
+2025-11-10 15:52:15,020 INFO user_id=user_3 page=1 page_size=10 load_time_ms=903 notes_count=1017
+2025-11-10 15:52:15,021 INFO 127.0.0.1 - - [10/Nov/2025 15:52:15] "GET /notes?user_id=user_3&page=1&page_size=10 HTTP/1.1" 200 -
+2025-11-10 15:52:15,069 INFO user_id=user_3 page=1 page_size=10 load_time_ms=786 notes_count=1017
+2025-11-10 15:52:15,070 INFO 127.0.0.1 - - [10/Nov/2025 15:52:15] "GET /notes?user_id=user_3&page=1&page_size=10 HTTP/1.1" 200 -
+2025-11-10 15:52:15,203 INFO user_id=no_such_user page=1 page_size=10 load_time_ms=22 notes_count=0
+2025-11-10 15:52:15,203 INFO 127.0.0.1 - - [10/Nov/2025 15:52:15] "GET /notes?user_id=no_such_user&page=1&page_size=10 HTTP/1.1" 200 -
+2025-11-10 15:52:15,612 INFO user_id=user_1 page=1 page_size=10 load_time_ms=302 notes_count=1038
+2025-11-10 15:52:15,613 INFO 127.0.0.1 - - [10/Nov/2025 15:52:15] "GET /notes?user_id=user_1&page=1&page_size=10&latency_ms=100 HTTP/1.1" 200 -
