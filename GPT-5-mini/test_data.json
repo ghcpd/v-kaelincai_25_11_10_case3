@@ -1,0 +1,27 @@
+[
+  {
+    "name": "normal_load_150",
+    "input": {"user_id": "u1", "page": 1, "page_size": 150},
+    "expected_max_ms": 3000
+  },
+  {
+    "name": "heavy_load_10000",
+    "input": {"user_id": "u2", "page": 1, "page_size": 10},
+    "expected_max_ms": 500
+  },
+  {
+    "name": "concurrency_5_users",
+    "input": {"user_id": "u_multi", "page": 1, "page_size": 10},
+    "expected_max_ms": 800
+  },
+  {
+    "name": "empty_dataset",
+    "input": {"user_id": "u_empty", "page": 1, "page_size": 10},
+    "expected_max_ms": 500
+  },
+  {
+    "name": "latency_injection",
+    "input": {"user_id": "u_slow", "page": 1, "page_size": 10, "inject_latency_ms": 200},
+    "expected_max_ms": 800
+  }
+]
