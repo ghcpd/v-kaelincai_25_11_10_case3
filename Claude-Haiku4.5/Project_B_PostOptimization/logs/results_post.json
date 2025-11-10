@@ -1,0 +1,70 @@
+{
+  "test_suite": "Post-Optimization Tests",
+  "timestamp": "2025-11-10T15:09:44.273051",
+  "total_tests": 5,
+  "passed": 5,
+  "failed": 0,
+  "results": [
+    {
+      "test_id": "test_case_1",
+      "test_name": "normal_load_100_notes_paginated",
+      "status": "PASS",
+      "load_time_ms": 3.1290054321289062,
+      "total_notes": 10,
+      "returned_count": 10,
+      "correctness": 100,
+      "memory_used_mb": 0.06640625,
+      "threshold_ms": 500,
+      "pagination_enabled": true
+    },
+    {
+      "test_id": "test_case_2",
+      "test_name": "heavy_load_10k_notes_paginated",
+      "status": "PASS",
+      "load_time_ms": 24.135351181030273,
+      "total_notes": 1000,
+      "returned_count": 10,
+      "correctness": 100,
+      "memory_used_mb": 9.0703125,
+      "threshold_ms": 500,
+      "pagination_enabled": true
+    },
+    {
+      "test_id": "test_case_3",
+      "test_name": "concurrent_5_users_1000_notes_paginated",
+      "status": "PASS",
+      "concurrent_users": 5,
+      "total_requests": 15,
+      "successful_requests": 15,
+      "success_rate": 100.0,
+      "avg_load_time_ms": 7.040182749430339,
+      "throughput_req_per_s": 1014.8164397703077,
+      "total_time_ms": 14.780998229980469,
+      "memory_used_mb": 1.53125,
+      "errors": 0
+    },
+    {
+      "test_id": "test_case_4",
+      "test_name": "edge_case_empty_dataset_paginated",
+      "status": "PASS",
+      "load_time_ms": 2.2606849670410156,
+      "total_notes": 0,
+      "correctness": 100,
+      "memory_used_mb": 0.0,
+      "threshold_ms": 100
+    },
+    {
+      "test_id": "test_case_5",
+      "test_name": "pagination_lazy_loading_5k_notes",
+      "status": "PASS",
+      "first_page_load_ms": 23.83589744567871,
+      "second_page_load_ms": 0.2579689025878906,
+      "total_pages": 50,
+      "first_page_notes": 20,
+      "second_page_notes": 20,
+      "correctness": 100,
+      "cache_enabled": true,
+      "lazy_loading_enabled": true
+    }
+  ]
+}

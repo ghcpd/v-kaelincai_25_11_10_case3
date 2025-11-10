@@ -1,0 +1,137 @@
+{
+  "test_cases": [
+    {
+      "id": "test_case_1",
+      "name": "Normal Load (100 notes)",
+      "description": "Standard use case with 100 notes. Expected to load smoothly.",
+      "scenario_type": "normal",
+      "input": {
+        "user_id": "user_001",
+        "page": 1,
+        "page_size": 10,
+        "dataset_size": 100
+      },
+      "expected_output": {
+        "total_notes": 100,
+        "returned_count_pre": 100,
+        "returned_count_post": 10,
+        "correctness_check": "all_notes_present_in_data"
+      },
+      "performance_thresholds": {
+        "pre_optimization_max_ms": 5000,
+        "post_optimization_max_ms": 500,
+        "success_rate": 100
+      },
+      "pass_fail_condition": "time_pre <= 5000ms AND time_post <= 500ms AND correctness == 100%"
+    },
+    {
+      "id": "test_case_2",
+      "name": "Heavy Load (10,000 notes)",
+      "description": "Large dataset simulating real-world usage with many notes. Pre-opt should be very slow; post-opt should remain fast.",
+      "scenario_type": "heavy",
+      "input": {
+        "user_id": "user_002",
+        "page": 1,
+        "page_size": 10,
+        "dataset_size": 10000
+      },
+      "expected_output": {
+        "total_notes": 10000,
+        "returned_count_pre": 10000,
+        "returned_count_post": 10,
+        "correctness_check": "all_notes_present_in_data"
+      },
+      "performance_thresholds": {
+        "pre_optimization_max_ms": 30000,
+        "post_optimization_max_ms": 500,
+        "success_rate": 100
+      },
+      "pass_fail_condition": "time_pre <= 30000ms AND time_post <= 500ms AND correctness == 100%"
+    },
+    {
+      "id": "test_case_3",
+      "name": "Concurrency (5 users, 1000 notes each)",
+      "description": "Multiple users accessing simultaneously. Tests thread safety and concurrent performance.",
+      "scenario_type": "concurrent",
+      "input": {
+        "concurrent_users": 5,
+        "requests_per_user": 3,
+        "dataset_size": 1000,
+        "page_size": 10
+      },
+      "expected_output": {
+        "total_requests": 15,
+        "expected_success_rate": 100,
+        "correctness_check": "no_data_loss_concurrent_access"
+      },
+      "performance_thresholds": {
+        "pre_optimization_avg_ms": 8000,
+        "post_optimization_avg_ms": 400,
+        "throughput_post_requests_per_sec": 10
+      },
+      "pass_fail_condition": "concurrent_success_rate == 100% AND post_throughput >= 10 req/s"
+    },
+    {
+      "id": "test_case_4",
+      "name": "Edge Case (Empty dataset)",
+      "description": "Handles empty note list gracefully without errors.",
+      "scenario_type": "edge_case",
+      "input": {
+        "user_id": "user_empty",
+        "page": 1,
+        "page_size": 10,
+        "dataset_size": 0
+      },
+      "expected_output": {
+        "total_notes": 0,
+        "returned_notes": [],
+        "error": null,
+        "status": "success"
+      },
+      "performance_thresholds": {
+        "pre_optimization_max_ms": 1000,
+        "post_optimization_max_ms": 100,
+        "success_rate": 100
+      },
+      "pass_fail_condition": "no_errors AND empty_response_valid == true"
+    },
+    {
+      "id": "test_case_5",
+      "name": "Network Latency Simulation (Pagination with 5000 notes)",
+      "description": "Simulates network delay. Post-opt with pagination + async should handle better.",
+      "scenario_type": "latency_injection",
+      "input": {
+        "user_id": "user_latency",
+        "page": 1,
+        "page_size": 20,
+        "dataset_size": 5000,
+        "network_delay_ms": 100
+      },
+      "expected_output": {
+        "total_notes": 5000,
+        "returned_count_pre": 5000,
+        "returned_count_post": 20,
+        "first_page_loaded": true
+      },
+      "performance_thresholds": {
+        "pre_optimization_max_ms": 15000,
+        "post_optimization_max_ms": 600,
+        "success_rate": 100
+      },
+      "pass_fail_condition": "time_post remains <= 600ms despite network delay"
+    }
+  ],
+  "dataset_generation": {
+    "note_template": {
+      "id": "note_<index>",
+      "user_id": "<user_id>",
+      "title": "Note Title <index>",
+      "content": "This is the content of note <index>. Lorem ipsum dolor sit amet, consectetur adipiscing elit.",
+      "created_at": "<timestamp>",
+      "updated_at": "<timestamp>",
+      "tags": ["tag1", "tag2", "tag3"]
+    },
+    "dataset_sizes": [100, 1000, 5000, 10000],
+    "seed": 42
+  }
+}

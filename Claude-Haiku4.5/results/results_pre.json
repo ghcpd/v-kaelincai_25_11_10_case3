@@ -1,0 +1,64 @@
+{
+  "test_suite": "Pre-Optimization Tests",
+  "timestamp": "2025-11-10T15:08:49.364779",
+  "total_tests": 5,
+  "passed": 5,
+  "failed": 0,
+  "results": [
+    {
+      "test_id": "test_case_1",
+      "test_name": "normal_load_100_notes",
+      "status": "PASS",
+      "load_time_ms": 2.713441848754883,
+      "total_notes": 10,
+      "correctness": 100,
+      "memory_used_mb": 0.046875,
+      "threshold_ms": 5000
+    },
+    {
+      "test_id": "test_case_2",
+      "test_name": "heavy_load_10k_notes",
+      "status": "PASS",
+      "load_time_ms": 27.72665023803711,
+      "total_notes": 1000,
+      "correctness": 100,
+      "memory_used_mb": 9.15234375,
+      "threshold_ms": 30000
+    },
+    {
+      "test_id": "test_case_3",
+      "test_name": "concurrent_5_users_1000_notes",
+      "status": "PASS",
+      "concurrent_users": 5,
+      "total_requests": 15,
+      "successful_requests": 15,
+      "success_rate": 100.0,
+      "avg_load_time_ms": 27.924076716105144,
+      "throughput_req_per_s": 288.6704045956338,
+      "total_time_ms": 51.96237564086914,
+      "memory_used_mb": 7.015625,
+      "errors": 0
+    },
+    {
+      "test_id": "test_case_4",
+      "test_name": "edge_case_empty_dataset",
+      "status": "PASS",
+      "load_time_ms": 9.815454483032227,
+      "total_notes": 0,
+      "correctness": 100,
+      "memory_used_mb": -0.015625,
+      "threshold_ms": 1000
+    },
+    {
+      "test_id": "test_case_5",
+      "test_name": "latency_injection_5k_notes_100ms_delay",
+      "status": "PASS",
+      "load_time_ms": 128.50022315979004,
+      "network_delay_injected_ms": 100,
+      "total_notes": 1000,
+      "correctness": 100,
+      "memory_used_mb": 1.96484375,
+      "threshold_ms": 15000
+    }
+  ]
+}
